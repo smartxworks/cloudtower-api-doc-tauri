@@ -197,7 +197,7 @@ const config = {
             label: "下载",
             position: "right",
             items: [
-              { label: "桌面端", href: "https://github.com/smartxworks/cloudtower-api-doc-tauri/releases/tag/v2.18.0"}            ]
+              { label: "桌面端", href: "https://github.com/smartxworks/cloudtower-api-doc-tauri/releases/tag/v2.24.1"}            ]
           },
           {
             type: "localeDropdown",
