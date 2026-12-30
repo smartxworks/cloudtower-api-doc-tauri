@@ -7,10 +7,6 @@ import CodeBlock from '@theme/CodeBlock'
 
 <>Python 环境下的 {Terminology['terminology']['zh-CN']['PRODUCT']} SDK，适用于 2.7 和 3.4 及以上版本</>
 
-<h1>{Terminology['terminology']['zh-CN']['PRODUCT']} Python SDK</h1>
-
-<>Python 环境下的 {Terminology['terminology']['zh-CN']['PRODUCT']} SDK，适用于 2.7 与 3.4 以上版本。</>
-
 - <a href={`https://github.com/${CodeTerminology["python_github_address"]}`}>源码地址</a>
 - <a href={`https://github.com/${CodeTerminology["python_github_address"]}`}>下载地址</a>
 

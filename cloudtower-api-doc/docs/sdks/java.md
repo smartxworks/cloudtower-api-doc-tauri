@@ -7,10 +7,6 @@ import CodeBlock from '@theme/CodeBlock'
 
 <>Java 环境下的 {Terminology['terminology']['zh-CN']['PRODUCT']} SDK，适用于 Java 1.8 及以上版本</>
 
-<h1>{Terminology['terminology']['zh-CN']['PRODUCT']} Java SDK</h1>
-
-<>Java 环境下的 {Terminology['terminology']['zh-CN']['PRODUCT']} SDK，适用于 Java 1.8 及以上版本</>
-
 - <a href={`https://github.com/${CodeTerminology["java_github_address"]}`}>源码地址</a>
 - <a href={`https://github.com/${CodeTerminology["java_github_address"]}/releases`}>下载地址</a>
 - <a href={`https://code.${'s' + 'martx'}.com`}>文档链接</a>
