@@ -70,6 +70,45 @@ function fetchReadmeFromGitHub(repo, branch = 'master') {
 }
 
 /**
+ * 移除 README 顶部的标题和简介段落
+ * 文档页已经通过 frontmatter 的 title 和 SDK_CONFIG.description 提供标题与简介，
+ * 若保留 README 的一级标题和首段简介，页面会重复显示标题和描述。
+ * @param {string} content - README 内容
+ * @returns {string} 处理后的内容
+ */
+function stripReadmeHeader(content) {
+  const lines = content.split('\n');
+  let index = 0;
+
+  while (index < lines.length && lines[index].trim() === '') {
+    index++;
+  }
+
+  if (index >= lines.length || !/^#\s+/.test(lines[index])) {
+    return content;
+  }
+
+  // 跳读一级标题及其后的空行
+  index++;
+  while (index < lines.length && lines[index].trim() === '') {
+    index++;
+  }
+
+  // 跳过标题后的首段简介（仅当它是普通段落时）
+  if (index < lines.length && !/^\s*(#|[-*+>|`<]|\d+\.)/.test(lines[index])) {
+    while (index < lines.length && lines[index].trim() !== '') {
+      index++;
+    }
+  }
+
+  while (index < lines.length && lines[index].trim() === '') {
+    index++;
+  }
+
+  return lines.slice(index).join('\n');
+}
+
+/**
  * 处理 README 内容，添加 frontmatter 并处理格式
  * @param {string} content - 原始 README 内容
  * @param {Object} config - SDK 配置
@@ -78,6 +117,7 @@ function fetchReadmeFromGitHub(repo, branch = 'master') {
 function processReadmeContent(content, config) {
   // 移除可能存在的 frontmatter
   content = content.replace(/^---\s*\n[\s\S]*?\n---\s*\n/, '');
+  content = stripReadmeHeader(content);
 
   content = processMarkdownContent(content, config);
   

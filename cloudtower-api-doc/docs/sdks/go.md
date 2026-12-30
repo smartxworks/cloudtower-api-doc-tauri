@@ -7,10 +7,6 @@ import CodeBlock from '@theme/CodeBlock'
 
 <>Golang 环境下的 {Terminology['terminology']['zh-CN']['PRODUCT']} SDK，适用于 golang 1.16 及以上版本</>
 
-<h1>{Terminology['terminology']['zh-CN']['PRODUCT']} Go SDK</h1>
-
-<>Golang 环境下的 {Terminology['terminology']['zh-CN']['PRODUCT']} SDK，适用于 golang 1.18 及以上版本</>
-
 - <a href={`https://github.com/${CodeTerminology["go_github_address"]}`}>源码地址</a>
 - <a href={`https://github.com/${CodeTerminology["go_github_address"]}/releases`}>下载地址</a>
 
