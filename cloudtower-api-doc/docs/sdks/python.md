@@ -15,13 +15,13 @@ import CodeBlock from '@theme/CodeBlock'
 - ### whl
 
   <CodeBlock language="shell">
-  {["pip install ", CodeTerminology["python_package_1"], "-2.23.0-py2.py3-none-any.whl\n"].join('')}
+  {["pip install ", CodeTerminology["python_package_1"], "-2.24.1-py2.py3-none-any.whl\n"].join('')}
   </CodeBlock>
 
 - ### tar.gz
 
   <CodeBlock language="shell">
-  {["tar xvzf ", CodeTerminology["python_package"], "-2.23.0.tar.gz\ncd ", CodeTerminology["python_package"], "-2.23.0\npython setup.py install\n"].join('')}
+  {["tar xvzf ", CodeTerminology["python_package"], "-2.24.1.tar.gz\ncd ", CodeTerminology["python_package"], "-2.24.1\npython setup.py install\n"].join('')}
   </CodeBlock>
 
 - ### git 源码安装

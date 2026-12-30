@@ -16,14 +16,14 @@ import CodeBlock from '@theme/CodeBlock'
 - ### Installing using the `.whl` file
 
   <CodeBlock language="shell">
-{`  pip install ${CodeTerminology["python_package_1"]}-2.21.0-py2.py3-none-any.whl`}
+{`  pip install ${CodeTerminology["python_package_1"]}-2.24.1-py2.py3-none-any.whl`}
 </CodeBlock>
 
 - ### Installing using the `.tar.gz` file
 
   <CodeBlock language="shell">
-{`  tar xvzf ${CodeTerminology["python_package"]}-2.21.0.tar.gz
-  cd ${CodeTerminology["python_package"]}-2.21.0
+{`  tar xvzf ${CodeTerminology["python_package"]}-2.24.1.tar.gz
+  cd ${CodeTerminology["python_package"]}-2.24.1
   python setup.py install`}
 </CodeBlock>
 
