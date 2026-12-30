@@ -6,7 +6,7 @@ import Terminology from '@site/terminology.json'
 import CodeTerminology from '@site/code-terminology.json'
 import CodeBlock from '@theme/CodeBlock'
 
-<>The {Terminology['terminology']['en-US']['PRODUCT']} SDK for Golang supports Golang 1.16 or later. </>
+<>The {Terminology['terminology']['en-US']['PRODUCT']} SDK for Golang supports Golang 1.18 or later. </>
 
 - <a href={`https://github.com/${CodeTerminology["go_github_address"]}`}>Source repository</a>
 - <a href={`https://github.com/${CodeTerminology["go_github_address"]}/releases`}>Download the SDK</a>
