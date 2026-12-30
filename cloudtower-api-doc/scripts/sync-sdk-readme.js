@@ -12,7 +12,7 @@ const SDK_CONFIG = {
     terminologyKey: 'go_github_address',
     title: 'Go',
     outputPath: path.join(__dirname, '../docs/sdks/go.md'),
-    description: 'Golang 环境下的 CloudTower SDK，适用于 golang 1.16 及以上版本'
+    description: 'Golang 环境下的 CloudTower SDK，适用于 golang 1.18 及以上版本'
   },
   java: {
     repo: 'smartxworks/cloudtower-java-sdk',
