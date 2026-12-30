@@ -73,6 +73,19 @@
    yarn api:new-example -v <version> --versioned
    ```
 
+### 每次 release 更新 SDK 版本
+
+每次 SDK 或产品版本 release 后，都需要同步更新 SDK 文档中的版本信息，避免文档页面继续展示旧版本的安装命令：
+
+1. **同步中文 SDK 文档**（安装命令中的 SDK 版本来自 SDK 仓库 README）
+   ```bash
+   yarn sync:sdk-readme all
+   # 或只同步单个 SDK
+   yarn sync:sdk-readme python
+   ```
+2. **更新英文 SDK 文档**：`cloudtower-api-doc/i18n/en/docusaurus-plugin-content-docs/current/sdks/python.md` 中的安装命令版本号需要手动同步为最新版本
+3. **更新适配说明**：在 `cloudtower-api-doc/docs/sdks/support_release.md` 与 `cloudtower-api-doc/i18n/en/docusaurus-plugin-content-docs/current/sdks/support_release.md` 中补充最新的 SDK 版本、产品版本与发布日期
+
 ## 脚本说明
 
 本文档说明 `cloudtower-api-doc/scripts/` 目录下各个脚本的功能和使用方法。
